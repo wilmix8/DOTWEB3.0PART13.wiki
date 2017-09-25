@@ -2,7 +2,7 @@ Welcome to the JWEB13.0 wiki!
 =============================
 
 
-JWEB13.0  is  also  called  as  JDollarPart14  and  it  is  invented  by  wilmix  jemin  j  in JDollar(JWEB)
+JWEB13.0  is  also  called  as  JDollarPart13  and  it  is  invented  by  wilmix  jemin  j  in JDollar(JWEB)
 
 at  year  2017.
 

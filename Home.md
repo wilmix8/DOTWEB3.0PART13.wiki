@@ -22,7 +22,7 @@ d)  J$JSAUCER : Better  than Tabernacle
 
 
 
-Note:  The  features   and  advantages  are   hidden  from  illegal  hackers
+Note:  This  features   and  advantages  are   hidden  from  illegal  hackers
 
 from   copying  it's  features  and  implementing  it ...
 

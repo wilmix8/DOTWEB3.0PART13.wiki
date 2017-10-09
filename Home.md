@@ -18,7 +18,8 @@ b) J$WEB => This  framework  is  used for  web purpose
 
 c) TABERNACLE :  JDollar new Advanced  Concepts 
 
-d)  J$JSAUCER : Better  than Tabernacle
+d)  J$JSAUCER : Serverless  web application.
+
 
 
 

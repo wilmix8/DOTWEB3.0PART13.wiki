@@ -1,15 +1,12 @@
-Welcome to the JWEB13.0 wiki!
+Welcome to the DOTWEBSSAUCER wiki!
 =============================
 
 
-JWEB13.0  is  also  called  as  JDollarPart13  and  it  is  invented  by  wilmix  jemin  j  in JDollar(JWEB)
-
-at  year  2017.
+ DOTWEBSAUCER  is  a  Programming Language which   is  invented  by  wilmix  jemin  j  in JDollar(JWEB)  at  year  2017.
 
 
-JWEB13.0  has  4  Modules  and  new  Technology  like  Tabernacle ,  J$JSAUCER 
+DOTWEBSAUCER  has  4  Modules  and  new  Technology  like  Tabernacle ,  J$JSAUCER ,etc
 
-and J$WEB....
 
 A) J$MEM  =>  This  is  a  Framework  and  Memory  Management  tool for  JDollar(JWEB).
 

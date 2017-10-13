@@ -21,6 +21,65 @@ d)  J$JSAUCER : Serverless  web application.
 e) J$UWP => J$USERINTERFACEWEBPAGES
 
 
+DOTWEBSAUCER  DEVICES  PROGRAM EXAMPLE-1
+========================================
+
+
+<JDollar>
+
+<PACK> Program5
+{
+  
+    <CLASS> Prog
+   {
+
+  
+      public void main()
+      {
+
+
+JDollar.Writeln(" <HTML>");
+ 
+  
+JDollar.Writeln("<form>");
+
+
+<MEMALLOCATE> // allocate  the  J$MEMMORY
+
+<J$MEM> //call  J$MEM GUI
+
+<STORE> //call STORE GUI
+
+<J$ADTS>  //call  J$ADVANCED-Datastructures GUI
+
+<J$WEBMEM>  //call  J$WEBMEM GUI
+
+<J$DTS>  //call  J$Datastructures GUI
+
+<J$MISC>   //call  J$MISC GUI; it  is   used  for  other  datastructures....
+
+
+
+
+JDollar.Writeln("</form>");
+
+JDollar.Writeln("</html>");
+      
+ 
+
+
+		
+%>
+
+
+?>
+
+
+Output:
+======
+
+This   J$program  will list  all   the  devices used like  J$MEM ,etc...
+===============================================================================
 
 
 Note:  This  features   and  advantages  are   hidden  from  illegal  hackers

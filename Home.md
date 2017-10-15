@@ -5,7 +5,7 @@ Welcome to the DOTWEBSSAUCER wiki!
  DOTWEBSAUCER  is  a  Programming Language which   is  invented  by  wilmix  jemin  j  in JDollar(JWEB)  at  year  2017.
 
 
-DOTWEBSAUCER  has  5  Modules  and  new  Technology  like  Tabernacle ,  J$JSAUCER 
+DOTWEBSAUCER  has  6  Modules  and  new  Technology  like  Tabernacle ,  J$JSAUCER 
 
 and J$WEB....
 
@@ -20,6 +20,7 @@ d)  J$JSAUCER : Serverless  web application.
 
 e) J$UWP => J$USERINTERFACEWEBPAGES
 
+f) J$FLOWCHART => This is related to J$ flowchart with GUI
 
 DOTWEBSAUCER  DEVICES  PROGRAM EXAMPLE-1
 ========================================
